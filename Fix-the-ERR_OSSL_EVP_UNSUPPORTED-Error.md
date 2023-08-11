@@ -1,3 +1,3 @@
 ```
-NODE_OPTIONS=--openssl-legacy-provider npm run start
+NODE_OPTIONS=--openssl-legacy-provider npm run serve
 ```
